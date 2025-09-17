@@ -1,0 +1,615 @@
+*{
+    box-sizing: border-box;
+    font-size: 20px;
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    
+}
+.header{
+    padding: 5px;
+    display: flex;
+    justify-content: space-between;
+    background-color: white;
+    width: 100%;
+    z-index: 99;
+    
+}
+.logo{
+    padding-left: 30px;
+    display: flex;
+    float: left;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.landing-navbutton{
+    width: 150px;
+    background-color: blue;
+    border: none;
+    padding: 7px;
+    color: white;
+    border-radius: 0.2rem;
+}
+.landing-navbutton a{
+    color: white;
+    font-size: 20px;
+}
+.landing-navbar{
+    padding: 10px 50px 10px 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.logo-img{
+
+    width: 50px;
+    height: 40px;
+    transform: rotate(37deg);
+}
+.logo-text{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 30px;
+    color: blue;
+}
+.navbar{
+
+    padding-right: 5px;
+    display: flex;
+    list-style: none;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+
+}
+.navbar2{
+    padding-right: 10px;
+    display: flex;
+    list-style: none;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+}
+.navlinks{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+.link{
+    font-size: 17px;
+    font-weight:500;
+    text-decoration: none;
+    color: #727272;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.link:hover{
+    color: blue;
+}
+.avatar{
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+}
+.ham-tog{
+    display: none;
+    align-items: center;
+    justify-content: center;
+}
+.ham-tog span img{
+    height: 40px;
+    width: 40px;
+}
+.intro{
+    padding-top: 100px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+.intro-caption{
+    text-transform: capitalize;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 700;
+    font-size: 50px;
+}
+.intro-maincaption{
+    font-size: 32px;
+    text-transform: capitalize;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.intro-auxilliarycaption{
+    font-size: 25px;
+    color: black;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.intro-button{
+    background-color: blue;
+    box-shadow: 0 0 10px blue;
+    width: 250px;
+    height: 50px;
+    border: none;
+    border-radius: 3rem;
+}
+.intro-link{
+    color: white;
+    text-transform: capitalize;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.employer-intro{
+    display: flex;
+    width: 100%;
+    padding: 50px 30px 15px 30px;
+    justify-content: center;
+    align-items: center;
+}
+.employer-caption{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 30px;
+    width: 90%;
+}
+.employer-introimg{
+    justify-content: center;
+    align-items: center;
+    width: 90%!important;
+}
+.employer-introimg img{
+    width: 100%!important;
+}
+.employer-caption h3{
+    text-align: left;
+    font-size: 25px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.employer-caption span{
+    text-align: left;
+    font-size: 15px;
+    color: #727272;
+}
+.employer-introbutton{
+    background-color: blue;
+    width: 180px;
+    height: 50px;
+    border: none;
+    border-radius: 3rem;
+}
+.employee-intro{
+    width: 100%;
+    padding: 70px 20px 20px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+.employee-captions{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+.employee-maincaption{
+    text-transform: center;
+    font-size: 50px;
+    color: black;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+.employee-subcaption{
+    text-transform: center;
+    text-align: center;
+    font-size: 30px;
+    color: black;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-transform: capitalize;
+}
+.employee-contents{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 5px;
+    justify-content: center;
+    align-items: center;
+
+}
+.employee-content{
+    height: 400px;
+    padding: 20px;
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    background-color: blue;
+    justify-content: center;
+    align-items: center;
+    border-radius: 1rem;
+    border-top-left-radius: 0rem;
+    border-top-right-radius: 0rem
+}
+.employee-content h1{
+    font-size: 35px;
+    color: white;
+    text-align: center;
+    text-transform: capitalize;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.employee-content h3{
+    color: white;
+    text-align: center;
+    font-size: 20px;
+    text-transform: capitalize;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.employee-contentbutton{
+    width: 270px;
+    height: 50px;
+    background-color: white;
+    border-radius: 3rem;
+    border: none;
+    
+}
+.employee-contentlink{
+    color: blue;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;;
+}
+.testimonials{
+    display: flex;
+    position: relative;
+    flex-direction: column;
+    width: 100%;
+    padding: 70px 20px 20px 20px;
+
+}
+.testimonials-caption{
+    font-size:50px;
+    text-align: Center;
+    text-transform: capitalize;
+    padding: 10px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.carousel{
+    position: relative;
+    width: 100%;
+    
+}
+.slide{
+    display: flex;
+    position: absolute;
+    width: 100%;
+    gap: 100px;
+    opacity: 1;
+    margin: 70px;
+}
+.quote{
+    width: 40%;
+    height: 40%;
+    padding: 50px;
+    background-color: blue;
+    justify-content: center;
+    border-radius: 2rem;
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+
+
+}
+.quote-icon{
+    font-size: 30px;
+    color: white;
+}
+.quote h4{
+    font-size: 20px;
+    color: white;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    line-height: 40px;
+    
+
+
+}
+.quote p{
+    font-size: 10px;
+    color: white;
+    text-align: right;
+    display: flex;
+}
+.quote-img{
+    width: 15%;
+    border-radius: 10rem;
+
+}
+
+.indicators{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+.top-company{
+    display: flex;
+    flex-direction: column;
+    padding: 70px 20px 20px 20px;
+    
+
+}
+.top-company h1{
+    font-size: 50px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: center;
+    text-transform: capitalize;
+    padding-bottom: 40px;
+    color: black;
+}
+.topo{
+    font-size: 50px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: center;
+    text-transform: capitalize;
+    padding-bottom: 40px;
+    color: blue;
+}
+.top-companies{
+   display: flex;
+}
+.top-companies img{
+    width: 120px;
+    margin-left: 150px;
+
+}
+.footer{
+    flex-direction: column;
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 70px;
+    padding: 20px;
+    padding-left: 20px;
+    
+  }
+  .foot{
+    display: flex;
+    padding: 10px;
+    justify-content: space-between;
+    margin-bottom: 20px;
+  }
+  .logo-houser{
+    display: flex;
+    flex-direction: column;
+  }
+
+  .motto{
+    text-transform: capitalize;
+    font-size: 20px;
+  }
+  .link-houser{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .link-header{
+    font-size: 23px;
+    color: blue;
+    text-transform: uppercase;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  }
+  .linkers li a{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font: 10px;
+    text-decoration-line: underline;
+
+  }
+
+  .linkers li{
+    list-style: none;
+    font: 15px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  }
+
+  .connect{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    
+
+  }
+  .connect-header{
+    font-size: 23px;
+    text-transform: uppercase;
+    color: blue;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  }
+  .connect-icon{
+    color: black;
+    font-size: 30px;
+    transition: 1s;
+  }
+  .connect-icon:hover{
+    transform: translateY(-10px);
+    color: blue;
+  }
+  .maker{
+    padding-top: 15px;
+    color: blue;
+    font-size: 20px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  }
+  .divide{
+    width: 100%;
+    height: 1px;
+    background-color: blue;
+  }
+.tutorial{
+    margin-top: 50px;
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    padding: 40px;
+    flex-direction: column;
+    gap: 20px;
+}
+.tutorial-header{
+    color: black;
+    font-size: 40px;
+    text-align: center;
+    text-transform: capitalize;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.tutorial-text{
+    color: blue;
+    font-size: 40px;
+    text-align: center;
+    text-transform: capitalize;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.tutor{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    width: 100%;
+    padding: 30px;
+    justify-content: center;
+    align-items: center;
+}
+
+.tutor-card{
+    display: flex;
+    border: 1px solid blue;
+    padding: 40px;
+    gap: 40px;
+    flex-direction: column;
+    height: 300px;
+    width: 320px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 2rem;
+}
+.tutor-cardno{
+    text-align: center;
+    border: 1px solid blue;
+    padding: 5px;
+    width: 30%;
+    font-size: 50px;
+    border-radius: 50%;
+    color: blue;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.tutor-writeup{
+    font-size: 20px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: blue;
+    text-transform: capitalize;
+    line-height: 30px;
+    text-align: center;
+
+}
+.employer{
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+}
+.post-jobheader{
+    font-size: 50px;
+    text-align: center;
+    color: black;
+    padding: 20px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.employer-post{
+    display: flex;
+    padding: 20px;
+    width: 100%;
+    gap: 30px;
+}
+.pic{
+    width: 100%;   
+}
+.post-jobbackground{
+    width: 100%;
+    height:100%;
+    opacity:1;
+}
+.post{
+    width: 100%;
+}
+.post-jobform{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.post-jobformheader{
+    font-size: 25px;
+    padding: 6px 0px;
+}
+.post-joblabel{
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.post-jobinput{
+    height: 38px;
+    padding: 5px;
+}
+.post-jobbutton{
+    background-color: blue;
+    color: white;
+    border: none;
+    padding: 5px;
+}
+.job-statuscont{
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+.job-statusheader{
+    padding: 10px;
+    font-size: 40px;
+    text-align: center;
+}
+.job-status{
+    padding: 30px;
+    width: 100%;
+}
+.job-statustable{
+    width: 100%;
+    border: 1px solid blue;
+}
+.job-statusposterrow{
+    display: flex;
+    width: 100%;
+    padding: 3px;
+    background-color: blue;
+}
+.job-statuspostercell{
+    width: 100%;
+    padding: 3px;
+    font-size: 20px;
+    color: white;
+    text-transform: capitalize;
+    text-align: left;
+    padding-left: 20px;
+}
+.job-statusapplicantrowheader{
+    font-size: 20px;
+
+}
+.job-statusapplicantheader{
+    padding: 5px;
+    text-align: left;
+    border: 1px solid blue;
+    
+}
+.job-statusapplicantrow{
+    font-size: 20px;
+ 
+}
+.job-statusapplicantcell{
+    padding: 5px;
+    text-align: left;
+    border: 1px solid blue;
+}

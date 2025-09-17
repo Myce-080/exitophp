@@ -1,0 +1,1115 @@
+*{
+    font-size: 20px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-size: 20px;
+}
+button{
+    background-color: #0097FB;
+    box-shadow: 0 0 5px #0097FB;
+    padding: 7px 25px;
+    border-radius: 0.2rem;
+    border: none;
+    height: 40px;
+}
+a{
+    text-decoration: none;
+
+}
+p{
+    margin: 0!important;
+    padding: 0!important;
+}
+/* styling body  */
+body{
+    padding: 10px 60px;
+}
+/* styling body done */
+/* styling landing page header */
+.land-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 10px;
+}
+.logo{
+    margin-right: 20px;
+    width: 100px;
+}
+.button-landhead{
+    margin-right: 30px;
+}
+.button-landhead a{
+    color: white;
+    text-decoration: none;
+}
+.hamburger-toggler{
+    width: 45px;
+    cursor: pointer;
+    display: none;
+}
+/* styling landing page headerdone */
+/* styling intro */
+.intro{
+    padding-top: 100px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+.intro-caption{
+    text-transform: capitalize;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 700;
+    font-size: 50px;
+}
+.intro-maincaption{
+    font-size: 32px;
+    text-transform: capitalize;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.intro-auxilliarycaption{
+    font-size: 25px;
+    color: #0097FB;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+/* .intro-button{
+    width: 250px;
+    height: 50px;
+} */
+.intro-link{
+    color: white;
+    text-decoration: none;
+    text-transform: capitalize;
+    font-size: 22px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+/* styling intro done */
+/* styling welcome */
+.welcome{
+    padding: 20px 5px;
+    display: flex;
+    margin-top: 70px;
+}
+.welcome-text{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+    gap: 40px;
+}
+.welcome-caption{
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-transform: capitalize;
+}
+
+.welcome-caption h3{
+    font-size: 30px;
+}
+.welcome-button{
+    width: 300px;
+}
+.welcome-button a{
+    color: white;
+    text-decoration: none;
+    text-transform: capitalize;
+    font-size: 20px;
+}
+.welcome-image{
+    width: 60%;
+    padding: 5px;
+}
+.welcome-image img{
+    width: 100%;
+}
+/* styling welcome done */
+/* styling employer tutorial */
+.tutorial{
+    margin-top: 50px;
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    padding: 40px;
+    flex-direction: column;
+    gap: 20px;
+}
+.tutorial-header{
+    color: black;
+    font-size: 40px;
+    text-align: center;
+    text-transform: capitalize;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.tutorial-text{
+    color: #0097FB;
+    font-size: 40px;
+    text-align: center;
+    text-transform: capitalize;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.tutor{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+    width: 100%;
+    padding: 5px;
+    justify-content: center;
+    align-items: center;
+}
+
+.tutor-card{
+    display: flex;
+    padding: 5px;
+    gap: 40px;
+    flex-direction: column;
+    height: 350px;
+    width: 245px;
+    justify-content: center;
+    align-items: center;
+}
+.tutor-card img{
+    width: 280px;
+}
+.tutor-writeup{
+    font-size: 20px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: #0097FB;
+    text-transform: capitalize;
+    line-height: 30px;
+    text-align: center;
+
+}
+/* styling employer tutorial done */
+/* styling trustees */
+.top-company{
+    display: flex;
+    flex-direction: column;
+    padding: 70px 20px 20px 20px;
+    
+
+}
+.top-company h1{
+    font-size: 45px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-transform: capitalize;
+    padding-bottom: 40px;
+    color: black;
+}
+.topo{
+    font-size: 50px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: center;
+    text-transform: capitalize;
+    padding-bottom: 40px;
+    color: #0097FB;
+}
+.top-companies{
+   display: flex;
+}
+.top-companies img{
+    width: 120px;
+    margin-left: 150px;
+
+}
+.plus{
+    font-size: 50px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: center;
+    text-transform: capitalize;
+    padding-bottom: 40px;
+    color: #0097FB;
+    
+}
+/* styling trustees done */
+/* styling footer */
+.footer{
+    flex-direction: column;
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 70px;
+    padding: 20px;
+    padding-left: 20px;
+    
+  }
+  .foot{
+    display: flex;
+    padding: 50px 10px;
+    justify-content: space-between;
+    margin-bottom: 20px;
+  }
+  .logo-houser{
+    display: flex;
+    flex-direction: column;
+  }
+
+  .motto{
+    text-transform: capitalize;
+    font-size: 20px;
+  }
+  .link-houser{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .link-header{
+    font-size: 23px;
+    color: #0097FB;
+    text-transform: uppercase;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  }
+  .linkers li a{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font: 10px;
+    text-decoration-line: underline;
+
+  }
+
+  .linkers li{
+    list-style: none;
+    font: 15px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  }
+
+  .connect{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    
+
+  }
+  .connect-header{
+    font-size: 23px;
+    text-transform: uppercase;
+    color: #0097FB;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  }
+  .connect-icon{
+    color: black;
+    font-size: 30px;
+    transition: 1s;
+    padding: 4px;
+  }
+  .connect-icon:hover{
+    transform: translateY(-10px);
+    color: #0097FB;
+  }
+  .maker{
+    padding-top: 15px;
+    color: #0097FB;
+    font-size: 15px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  }
+  .divide{
+    width: 100%;
+    height: 1px;
+    background-color: #0097FB;
+  }
+/* styling footer done */
+/* styling signup */
+.signupform{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+}
+.sign{
+    width: 60%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+  }
+  .button-container{
+    display: flex;
+    gap: 50px;
+    /* justify-content: cneter;
+    align-items: center; */
+  }
+  .regbutton{
+    text-decoration: none;
+    border-bottom: 3px solid #0097FB;
+    border-radius: 0px ;
+    background-color: white!important;
+    box-shadow: none;
+  }
+  .regbutton2{
+    text-decoration: none;
+    border-bottom: 3px solid #edeeef;
+    border-radius: 0px ;
+    background-color: white!important;
+    box-shadow: none;
+  }
+    
+  .regbutton a{
+    text-decoration: none;
+    color: #0097FB;
+    font-size: 20px;
+  }
+  .regbutton2 a{
+    text-decoration: none;
+    color: #0097FB;
+    font-size: 20px;
+  }
+  .he1{
+    font-size: 50px;
+    color: #0097FB;
+    text-align: center;
+  
+  }
+  .signform{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 30px;
+  
+  }
+  .signform label{
+    text-align: left;
+    font-size: 20px;
+  }
+  .signform textarea{
+    width: 400px;
+    border: 1px solid #0097FB;
+    border-radius: 0.5rem;
+    padding: 2%;
+  }
+  .signform input{
+    width: 400px;
+    height: 40px;
+    border: 1px solid #0097FB;
+    border-radius: 0.5rem;
+    padding: 2%;
+  }
+  .signform select{
+    width: 400px;
+    height: 40px;
+    border: 1px solid #0097FB;
+    border-radius: 0.5rem;
+    padding: 2%;
+  }
+  .signform-extra{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+  }
+  .signform-extra input{
+    width: 15px;
+  }
+  .signform-extra label{
+    font-size: 15px;
+  }
+  .signform-extra a{
+    font-size: 15px;
+  }
+  .forget{
+    font-size: 15px;
+    text-align: left;
+  }
+/* styling signup done */
+/* styling express signup */
+.express-signup{
+    width: 100%;
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+.express-signupcard{
+    padding: 10px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #0097FB;
+    gap: 10px;
+}
+.express-signupimg{
+    width: 500px;
+    padding: 10px;
+    border-bottom: 1px solid #0097FB;
+
+}
+.express-signuptext{
+    color: #0097FB;
+    font-size: 25px;
+}
+.express-signupbutton{
+    color: white;
+}
+/* styling express signup done */
+/* styling general body */
+.general-body{
+    padding: 0;
+    margin: 0;
+    gap: 1%;
+    background-color: #f5f2f2;
+}
+.page{
+    display: flex;
+    padding: 0;
+    margin: 0;
+    gap: 1px;
+}
+
+.content-body{
+    display: flex!important;
+    flex-direction: column!important;
+    justify-content: center!important;
+    align-items: center!important;
+    width: 100%;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    gap: 30px;
+}
+.ham-tog{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #0097FB;
+    padding: 5px;
+    border-radius: 0.2rem;
+}
+.ham-tog img{
+    height: 28px;
+    width: 32px;
+}
+/* styling general body done */
+/* styling header  */
+.lander{
+    position: sticky;
+    top: 0;
+    z-index: 99;
+    display: flex;
+    justify-content: space-between;
+    background-color: white;
+    width: 100%;
+}
+.header-nav{
+    display: none;
+    flex-direction: column;
+    width: 15%;
+    height: 100%;
+    position: fixed;
+    background-color: white;
+    padding: 10px;
+    gap: 20px;
+    border-right: 1px solid #0097FB;
+    z-index: 99;
+}
+.header-nav span{
+    display: flex;
+    gap: 5px;
+    padding: 5px;
+}
+.navbar{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    margin-top: 80px;
+    overflow-x: hidden;
+    
+}
+.navbar a{
+    color: #0097FB;
+    font-size: 15px;
+    display: flex;
+    padding: 2px;
+    flex-direction: column;
+    text-transform: capitalize;
+
+}
+.navbar span:hover{
+    border-bottom: 3px solid #0097FB;
+    background-color: #def2ff;
+    color: #0097FB;
+    transition: 0.3s;
+}
+.avatar{
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+}
+
+.navbar{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+#ham-sensor:checked ~ .header-nav {
+    display: flex !important;
+    transition: 1s;
+  }
+/* #ham-sensor:checked ~ .content-body {
+    margin-left: 150px;
+    transition: 0.5s;
+  } */
+/* styling header done*/
+/* styling employer's dashboard */
+.job-statuscont{
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    padding: 0;
+    
+}
+.job-statusheader{
+    color: #0097FB;
+    padding: 10px;
+    font-size: 40px;
+    text-align: center;
+}
+.job-status{
+    padding: 30px;
+    width: 100%;
+}
+.job-statustable{
+    background-color: white;
+    width: 100%;
+    border: 1px solid #0097FB;
+}
+.job-statusposterrow{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    padding: 3px;
+    background-color: #0097FB;
+}
+.job-statuspostercell{
+    width: 100%;
+    padding: 3px;
+    font-size: 15px;
+    color: white;
+    text-transform: capitalize;
+    text-align: left;
+    padding-left: 20px;
+    border-right:1px solid white ;
+}
+.job-statusapplicantrowheader{
+    font-size: 15px;
+
+}
+.job-statusapplicantheader{
+    padding: 5px;
+    text-align: left;
+    border: 1px solid #0097FB;
+    font-size: 15px;
+    
+}
+.job-statusapplicantrow{
+    font-size: 15px;
+ 
+}
+.job-statusapplicantcell{
+    padding: 5px;
+    text-align: left;
+    font-size: 15px;
+    border: 1px solid #0097FB;
+}
+/* .styling profile  */
+.profile{
+    display: flex;
+    flex-direction: column;
+    font-size: 20px;
+    width: 60%;
+    box-shadow: 0 0 10px #0097FB;
+}
+.profiles{
+    display: flex;
+    flex-direction: column;
+    font-size: 20px;
+    width: 60%;
+    box-shadow: 0 0 10px #0097FB;
+}
+.sub-profile{
+    display: flex;
+    flex-direction: column;
+    padding: 5px;
+    padding: 10px;
+    height: 100%;
+
+}
+.profile-pic{
+    background-color: white;
+    border-radius: 50%;
+    width: 250px;
+    height: 200px;
+}
+.profile-pic img{
+    width: 100%;
+    height: 100%;
+}
+.profile-maindetails{
+    display: flex;
+    justify-content: space-between;
+    color: white;
+}
+.profile-maindetails p{
+   font-size: 23px!important;
+   font-weight: 550;
+}
+.profile p{
+    font-size: 18px;
+}
+.profiles > div {
+    width: 50%;
+  }
+.sub-profile2{
+    background-color: white;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 5px;
+    height: 100%;
+}
+.profile-space{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.profile-label{
+    color: #0097FB;
+    font-size: 20px;
+    font-weight: 550;
+}
+
+/* .styling profile done */
+/* styling jobs */
+.search-form{
+    display: flex;
+    width: 60%;
+    padding: 5px;
+    background-color: white;
+    border-radius: 0.2rem;
+    justify-content: space-between;
+    box-shadow: 0 0 10px #727272;
+}
+.search{
+    width: 75%;
+    border: 0px solid white;
+    padding: 10px;
+}
+.search-button{
+    width: 20%;
+    height: 100%;
+    border-radius: 0.2rem;
+    font-size: 15px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.jobs-cont{
+    display: flex;
+    width: 100%;
+    /* justify-content: space-between; */
+    margin-left: 20px;
+
+}
+.jobs{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+    
+
+}
+.job-link{
+    width: 85%;
+    text-decoration: none;
+    background-color: white;
+    border-radius: 0.5rem;
+    border: 0.2px solid #0097FB;
+    cursor: pointer;
+}
+.job{
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+    gap: 10px;
+}
+.job-title{
+    color: black;
+    font-weight: 700;
+    font-size: 25px;
+}
+.job-address{
+    color: black;
+    font-size: 16px;
+}
+.job-company{
+    color: black;
+    font-size: 18px;
+    font-weight: 600;
+}
+.job-types{
+    display: flex;
+    gap: 5px;
+    margin: 0;
+    padding: 0;
+}
+.job-type{
+    color: #383737!important;
+    background-color: #ceecfe!important;
+    padding: 5px;
+    font-size: 16px;
+    font-weight: 550;
+    border-radius: 0.2rem;
+}
+.job-type p{
+    padding: 0!important;
+}
+.job-descript{
+    height: 120px!important;
+    overflow: hidden!important;
+    text-overflow: ellipsis!important;
+    font-size: 15px;
+    color: black;
+}
+.job-details{
+    width: 50%;
+    height: 100vh;
+    position: sticky;
+    gap: 15px;
+    top: 80px;
+    background-color: white;
+    background-color: white;
+    border-radius: 0.2rem;
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+}
+.basic-details{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: white;
+    box-shadow: 0 0 10px #727272;
+    padding: 10px;
+}
+.job-description{
+    font-size: 15px;
+    overflow-y: scroll!important;
+    padding: 10px;
+    font-size: 15px;
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+}
+.details {
+    display: flex;
+    flex-direction: column;
+    font-size: 17px;
+}
+.details-head{
+    font-size: 20px;
+    font-weight: 600;
+}
+
+
+
+/* styling jobs done */
+/* styling inbox */
+.inbox-cont {
+    width: 100%;
+    display: flex;
+    height: 90vh;
+    background-color: #f9f9f9;
+  }
+  
+  .inbox-cont .inbox-people {
+    background-color: #ffffff;
+    border-right: 1px solid #e0e0e0;
+    overflow-y: auto;
+    padding: 10px;
+    width: 30%;
+  }
+
+  .inbox-cont .people {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    border-bottom: 1px solid #e0e0e0;
+    cursor: pointer;
+  }
+  
+  .inbox-cont .people:hover {
+    background-color: #f0f0f0;
+  }
+  
+  .inbox-cont .people img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+  }
+  .people p{
+    color: black!important;
+  }
+  
+  .inbox-cont .inbox-details {
+    width: 70%;
+    background-color: #ffffff;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow-y: auto;
+    width: 100%;
+  }
+  
+
+  .letters {
+    flex-grow: 1;
+    overflow-y: auto;
+  }
+  
+  .letter {
+    background-color: #f1f5f9;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    width: fit-content;
+    max-width: 60%;
+  }
+  .img-details{
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    gap: 20px;
+  }
+  .img-details img{
+    width: 35px;
+    border-radius: 50%;
+  }
+ .inbox-date{
+    text-align: right;
+    color: #676767;
+    font-size: 15px;
+
+  }
+  
+  .letter p {
+    margin: 0;
+    color: #383737!important;
+  }
+  
+  .inbox-input {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-top: 1px solid #e0e0e0;
+    padding: 10px;
+  }
+  
+  .inbox-input input {
+    flex-grow: 1;
+    padding: 10px;
+    border: 1px solid #e0e0e0;
+    border-radius: 5px;
+  }
+  
+  .inbox-input button {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .inbox-input button:hover {
+    background-color: #0056b3;
+  }
+  .faqs{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 90%;
+    padding: 5px;
+  }
+  .faq{
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    border: 0.2px solid #0097FB;
+    border-radius: 0.2rem;
+    cursor: pointer;
+    transition: 1s;
+
+  }
+  .question{
+    font-size: 20px;
+    padding: 10px;
+    background-color: white;
+    color: #0097FB;
+    border-radius: 0.2rem;
+  }
+  .answer{
+    display: none;
+    padding: 10px;
+    transition: 1s;
+  }
+  .answer p{
+    font-size: 15px;
+  }
+  .faq.active .answer{
+    display: flex;
+    transition: 1s;
+  }
+  .faq.active .question{
+    background-color: #d5f7ff;
+    font-weight: 800;
+  }
+/* styling inbox done */
+
+/* styling employer's dashboard done */
+@media screen and (max-width: 768px){
+    body{
+        padding: 10px;
+    }
+    .logo{
+        width: 100px;
+        margin-right: 2px;
+    }
+    .button-landhead{
+        width: 100px;
+        padding: 2px !important;
+        margin-right: 3px;
+        height: 30px;
+    }
+    .button-landhead a{
+        font-size: 15px;
+    }
+    .foot{
+        flex-direction: column;
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+    .intro-caption{
+        text-align: center;
+    }
+    .intro-maincaption{
+        text-align: center;
+    }
+    .welcome{
+        flex-direction: column;
+        gap: 20px;
+    }
+    .welcome-image{
+        width: 100%;
+    }
+    .express-signup{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .express-signupcard{
+        width: 300px;
+    }
+    .express-signupimg{
+        width: 300px;
+    }
+    .signupform{
+        padding: 0;
+        margin: 0;
+    }
+    .sign{
+        padding: 0;
+        margin: 0;
+    }
+    .signform select{
+        width: 265px;
+        padding: 5px;
+        margin: 0;
+        font-size: 15px;
+    }
+    .options{
+        width: 15px!important;
+        padding: 5px;
+        margin: 0;
+        font-size: 15px;
+    }
+    .signform input{
+        width: 265px;
+        padding: 5px;
+        margin: 0;
+        font-size: 15px;
+    }
+    .signform textarea{
+        width: 265px;
+        padding: 0;
+        margin: 0;
+    }
+    .signform label{
+        width: 265px;
+        padding: 0;
+        margin: 0;font-size: 15px;
+    }
+    .signform{
+        justify-content: center;
+        align-items: center;
+        padding: 0;
+        margin: 0;
+    }
+    .he1{
+        font-size: 30px;
+    }
+    .button-container{
+        gap: 10px;
+    }
+    .regbutton{
+        width: 130px;
+    }
+    .regbutton2{
+        width: 130px;
+    }
+    .regbutton a{
+        font-size: 15px;
+    }
+    .regbutton2 a{
+        font-size: 15px;
+    }
+    .signform-extra{
+        gap: 2px;
+    }
+    .signform-extra input{
+        width: 15px;
+    }
+    .signform-extra label{
+        font-size: 10px;
+    }
+    .signform-extra a{
+        font-size: 10px;
+    }
+    .forget{
+        text-align: left!important; 
+        font-size: 10px;
+        float: left;
+    }
+    #det-gone{
+        display: none!important;
+    }
+    #det-show{
+        width: 100%!important;
+    }
+}
+
